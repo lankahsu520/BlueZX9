@@ -30,7 +30,7 @@ CFLAGS += $(CFLAGS_OTHERS) $(CFLAGS_CUSTOMER)
 CFLAGS += \
 					-DBLUEZX9 \
 					-DVERSION="\"$(BLUEZ_VERSION)\"" \
-					-include $(SDK_INC_DIR)/utilx9.h \
+					-include $(SDK_INC_DIR)/utilsx9.h \
 					-include $(BLUEZX9_DIR)/bluezx9.h \
 					-I$(BLUEZX9_DIR) \
 					-I$(BLUEZ_DIR) -I$(BLUEZ_DIR)/client -I$(BLUEZ_DIR)/lib \

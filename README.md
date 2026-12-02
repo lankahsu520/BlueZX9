@@ -7,7 +7,7 @@
 
 # 2. Depend on
 
-## - [utilx9](https://github.com/lankahsu520/utilx9)
+## - [utilsX9](https://github.com/lankahsu520/utilsX9)
 ## - [BlueZ](http://www.bluez.org/)
 > [Main BlueZ tree - GitHub](https://github.com/bluez/bluez)
 
@@ -1092,4 +1092,3 @@ export                                            Print environment variables
 # License
 
 > [BlueZX9](https://github.com/lankahsu520/BlueZX9) is based on [BlueZ](http://www.bluez.org/).
-
